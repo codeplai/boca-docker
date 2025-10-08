@@ -85,6 +85,7 @@ RUN boca-createjail || true
 RUN wget --progress=dot:giga https://download.java.net/java/GA/jdk17.0.2/dfd4a8d0985749f896bed50d7138ee7f/8/GPL/openjdk-17.0.2_linux-x64_bin.tar.gz \
     && tar -xvf openjdk-17* \
     && cd jdk-17* \
+    && mkdir -p /home/bocajail/usr/bin/ /home/bocajail/usr/lib/ \
     && cp -rf bin/* /home/bocajail/usr/bin/ \
     && cp -rf lib/* /home/bocajail/usr/lib/ \
     && cd .. \
